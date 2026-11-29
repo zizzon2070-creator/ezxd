@@ -1,0 +1,6 @@
+{
+  "name": "Aetherforge: Chronicle of the Abyss",
+  "description": "An addictive dark-fantasy 2D action roguelite with 6 vanguard classes, 36 weapons and mythic evolutions, elemental reaction synergies, a 42-node astral constellation skill tree, Aether Forge rune crafting, and a Gemini-powered Chronicle Oracle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
